@@ -1,12 +1,12 @@
 ---
 title: "Multi-Domain Learning for Plasmodium Development Classification"
-excerpt: "[[Thesis](/files/Research_Thesis_Plasmodium_Multi_Domain_Learning.pdf)] [[Presentation Slide](/files/Plasmodium_Thesis_Presentation.pdf)] [[Github Code](https://github.com/khanhtrq/Plasmodium_Multi_Domain_Information_Fusion)]
+excerpt: "[[Thesis](/files/Research_Thesis_Plasmodium_Multi_Domain_Learning.pdf)] [[Presentation Slide](/files/Plasmodium_Thesis_Presentation.pdf)] [[Github Code](https://github.com/quockhanh-tran/Plasmodium_Multi_Domain_Information_Fusion)]
         <br/> Plasmodium parasite life cycle development classification with Multi-Domain Information Fusion to tackle data imbalance.
         <br/><img src='/images/domain_fusion_illustration.png' width='400' style='height:auto;'>"
 collection: projects
 category: research_projects
 ---
-[[Thesis](/files/Research_Thesis_Plasmodium_Multi_Domain_Learning.pdf)] [[Presentation Slide](/files/Plasmodium_Thesis_Presentation.pdf)] [[Github Code](https://github.com/khanhtrq/Plasmodium_Multi_Domain_Information_Fusion)]
+[[Thesis](/files/Research_Thesis_Plasmodium_Multi_Domain_Learning.pdf)] [[Presentation Slide](/files/Plasmodium_Thesis_Presentation.pdf)] [[Github Code](https://github.com/quockhanh-tran/Plasmodium_Multi_Domain_Information_Fusion)]
 
 ## Context of the Research Project
 The research project was conducted at Hanoi University of Science and Technology (HUST), Vietnam, from September 2024 to January 2025. It was part of a research project collaborated with [French Armed Forces Center for Epidemiology and Public Health (CESPA)](https://www.defense.gouv.fr/sante/expertises-du-ssa/epidemiologie/centre-depidemiologie-sante-publique-armees) and [French Armed Forces Biomedical Research Institute (IRBA)](https://irba.sante.defense.gouv.fr/) on developing an automatic clinical testing for malaria medicine. Project advisors are Dr. Nguyen Thi Oanh at HUST, Assoc.Prof. Muriel Visani at La Rochelle University, and Asst.Prof. Thierry Urruty at Poiters University. The project also served as my Bachelor’s graduation thesis at HUST. The thesis achieved the **highest score** at Computer Vision Thesis Defense Committee, Winter 2024 Semester. We are in progress of publishing our work.

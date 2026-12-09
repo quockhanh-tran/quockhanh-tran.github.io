@@ -5,7 +5,7 @@ category: course_projects
 ---
 
 
-[[Github Repo](https://github.com/khanhtrq/Naive-Bayes-Classification)]
+[[Github Repo](https://github.com/quockhanh-tran/Naive-Bayes-Classification)]
 
 This project is my Project I for Bachelor's program in Winter 2021 Semester.
 

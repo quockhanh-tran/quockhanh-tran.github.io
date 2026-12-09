@@ -4,7 +4,7 @@ collection: projects
 category: course_projects
 ---
 
-[[Github Repo](https://github.com/khanhtrq/Satellite-Image-Time-Series-Classification)]  
+[[Github Repo](https://github.com/quockhanh-tran/Satellite-Image-Time-Series-Classification)]
 
 This project is a part of my AI training program in 2022 at [Computer Vision Lab](https://bkai.ai/research/cv-team/), The International Research Center for Artificial Intelligence (BK.AI), Hanoi University of Science and Technology. It was supervised by one member of Computer Vision Lab.
 

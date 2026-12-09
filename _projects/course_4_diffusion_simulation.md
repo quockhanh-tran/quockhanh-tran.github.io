@@ -4,7 +4,7 @@ collection: projects
 category: course_projects
 ---
 
-[[Report](/files/Diffusion_Simulation_Report.pdf)] [[Github Repo](https://github.com/khanhtrq/Diffusion-Simulation-with-Parallel-Programming)]  
+[[Report](/files/Diffusion_Simulation_Report.pdf)] [[Github Repo](https://github.com/quockhanh-tran/Diffusion-Simulation-with-Parallel-Programming)]
 
 This project is the refinement of my capstone project for the course Parallel and Distributed Programming in Spring 2022 Semester.  
 

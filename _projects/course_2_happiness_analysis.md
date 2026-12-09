@@ -3,7 +3,7 @@ title: Analysis of Countries Happiness
 collection: projects
 category: course_projects
 ---
-[[Presentation Slide](/files/Countries_Happiness_Presentation.pdf)] [[Github Repo](https://github.com/khanhtrq/Countries-Happiness-Analysis)]
+[[Presentation Slide](/files/Countries_Happiness_Presentation.pdf)] [[Github Repo](https://github.com/quockhanh-tran/Countries-Happiness-Analysis)]
 
 This project is the refinement of my Introduction to Data Science capstone project in Winter 2021 Semester.  
 
