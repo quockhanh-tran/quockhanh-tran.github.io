@@ -17,8 +17,8 @@ main:
   # - title: "Projects"
   #   url: /projects/
 
-  - title: "References"
-    url: /references/
+  # - title: "References"
+  #   url: /references/
         
   # - title: "Blog Posts"
   #   url: /year-archive/
