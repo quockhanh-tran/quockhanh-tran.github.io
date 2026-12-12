@@ -20,7 +20,7 @@ repository               : "quockhanh-tran/quockhanh-tran.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile_photo.jpeg"
+  avatar           : "profile.jpg"
   name             : "Quoc Khanh Tran"
   pronouns         : # example: "she/her"  
   bio              : "Ph.D. student in Data Science"
